@@ -1,1 +1,11 @@
 Ciclos de vida
+
+componentDidUpdate: Peticiones al servidor, timeout...
+
+componentWillUnmoun: Cuando se actualiza las propiedades
+
+componentWillUnmount: Por ejemplo para comprobar una tarea que esta en proceso, se utiliza mucho con un setinterva, cuando el componente desaparezca eliminar el evento. Se ejecuta antes de ocultarlo en el dom
+
+Peticiones sin Librerias
+fetch('https:').then(response => response.json()).then(a => console.log(JSON.stringify(a)))
+
