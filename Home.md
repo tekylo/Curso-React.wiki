@@ -9,3 +9,6 @@ componentWillUnmount: Por ejemplo para comprobar una tarea que esta en proceso, 
 Peticiones sin Librerias
 fetch('https:').then(response => response.json()).then(a => console.log(JSON.stringify(a)))
 
+Pintando listas
+Obligatorio poner el key para identificar cual es eso es por el virtual dom
+
