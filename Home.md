@@ -12,8 +12,7 @@ fetch('https:').then(response => response.json()).then(a => console.log(JSON.str
 Pintando listas
 Obligatorio poner el key para identificar cual es eso es por el virtual dom
 
-
+/** si el input tiene un name y se llame igual que la propiedad se puede hacer computando el estado [name]
 this.setState({
-    [name]: value /** si el input tiene un name y se llame igual que la propiedad se puede hacer computando el 
-                      estado
+    [name]: value 
   })
