@@ -16,3 +16,6 @@ Obligatorio poner el key para identificar cual es eso es por el virtual dom
 this.setState({
     [name]: value 
   })
+
+
+{...props} sirve para setear todas las props
