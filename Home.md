@@ -22,3 +22,13 @@ this.setState({
 
 let number = [1,1,1,1,2,3,5]
 Array.from(New Set(number))
+
+
+// Declaración de una variable de estado que llamaremos "count". setCount se puede llamar como quiera pero por //convención se usa setAlgo
+  const [count, setCount] = useState(0);
+const sum = (newCount) => setCount(newCount)
+
+useEffect se ejecuta con cualquier cambio 
+
+useEffect(() => console.log('mounted'), []); el [] hace que solo se ejecute una vez por eso se la pasa vacío, a useEffect se le puede pasar un segundo parámetro en este caso [] 
+sum(count + 1)
